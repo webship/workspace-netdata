@@ -1,0 +1,8 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site to the agent (the official netdata/netdata image at a pinned release): its console page, the local dashboard it ships (/v3/) and its API.",
+  "` reads a path of its API, `--alerts` lists the raised alerts,",
+  "`bash cmd-netdata-project.sh",
+  "`bash cmd-tools-netdata-cli.sh",
+  "`bash cmd-tools-testing.sh"
+]

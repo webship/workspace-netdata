@@ -1,0 +1,10 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos):": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site to the agent (the official netdata/netdata image at a pinned release): its console page, the local dashboard it ships (/v3/) and its API.": ".ddev.site إلى الوكيل (الصورة الرسمية netdata/netdata بإصدار مثبّت): صفحة وحدة التحكم، ولوحة المعلومات المحلية التي يأتي بها (/v3/)، وواجهته البرمجية.",
+  "` reads a path of its API, `--alerts` lists the raised alerts,": "` يقرأ مسارًا من واجهته البرمجية، و`--alerts` يعرض التنبيهات المرفوعة،",
+  "`bash cmd-netdata-project.sh": "`bash cmd-netdata-project.sh",
+  "`bash cmd-tools-netdata-cli.sh": "`bash cmd-tools-netdata-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "Netdata": "Netdata",
+  "A builder for Netdata monitoring agents (the local dashboard only, never claimed, the test settings of its step pack), and their tools": "منشئ لوكلاء المراقبة Netdata (لوحة المعلومات المحلية فقط، دون ربطها بأي حساب سحابي، مع إعدادات الاختبار لحزمة خطواتها)، وأدواتها"
+}
